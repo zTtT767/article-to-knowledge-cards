@@ -1,0 +1,3 @@
+interface:
+  display_name: "知识卡片"
+  short_description: "把粘贴的文章或本地 Markdown 和 TXT 文件整理成知识卡片"
